@@ -1,8 +1,7 @@
-Version: 1.0.7
+Version: 1.1.0
 Package Name: com.NguyenMesserschmidts.Einbuergerungstest
-Bundle Version Code: 7
+Bundle Version Code: 8
 
 Neu in dieser Version:
-- Auswahl des Bundeslands
-- Bilder zu Bundesländerspezifische Fragen hinzugefügt
-
+- Button sounds
+- Update to Android API Level 35

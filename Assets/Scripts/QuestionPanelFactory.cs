@@ -1,5 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -17,6 +16,16 @@ public class QuestionPanelFactory : MonoBehaviour
             instance.transform.SetParent(transform);
             Text text = instance.transform.Find("Text").GetComponent<Text>();
             text.text = q.titleText;
+            text = instance.transform.Find("RightAnswer").GetComponent<Text>();
+            try
+            {
+                text.text = "Antwort: " + q.answers[q.rightAnswerIdx];
+            }
+            catch (Exception)
+            {
+                Debug.LogWarning("Right Answer not found for idx=" + q.rightAnswerIdx);
+
+            }
         }
     }
 
