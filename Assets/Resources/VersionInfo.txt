@@ -1,7 +1,6 @@
-Version: 1.1.0
+Version: 1.2.0
 Package Name: com.NguyenMesserschmidts.Einbuergerungstest
-Bundle Version Code: 8
+Bundle Version Code: 9
 
 Neu in dieser Version:
-- Button sounds
-- Update to Android API Level 35
+- Update Unity Version
